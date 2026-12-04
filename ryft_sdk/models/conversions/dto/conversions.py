@@ -40,6 +40,7 @@ class Conversion(TypedDict):
     buy: ConversionBuy
     rate: NotRequired[float]
     status: str
+    triggerType: str
     reason: NotRequired[str]
     estimatedSettlementDate: NotRequired[str]
     settledTimestamp: NotRequired[int]
